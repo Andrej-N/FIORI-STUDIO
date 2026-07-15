@@ -1,0 +1,80 @@
+/* ============================================================
+   Studio Fiori — Design tokens
+   Palette: Bone + Sage. One accent, warm neutrals, no boxes.
+   Edit values here to re-theme the entire site.
+   ============================================================ */
+
+:root {
+  /* ---- Colour ------------------------------------------------ */
+  --bone:        #F4F3EE; /* primary background — warm paper */
+  --bone-deep:   #ECEAE1; /* alternating section background   */
+  --bone-sink:   #E4E1D6; /* placeholder / media base         */
+  --ink:         #22261F; /* primary text — soft charcoal     */
+  --ink-soft:    #3A3E35; /* secondary headings               */
+  --stone:       #837F74; /* muted body / captions            */
+  --stone-light: #A7A296; /* faint labels, disabled           */
+  --sage:        #7E8B6E; /* the single accent                */
+  --sage-deep:   #5F6B51; /* accent hover / text on bone      */
+  --sage-wash:   #E8EBE1; /* faint accent fill                */
+  --line:        rgba(34, 38, 31, 0.13);  /* hairline dividers */
+  --line-soft:   rgba(34, 38, 31, 0.07);
+  --white:       #FCFBF8; /* the only near-white (frames)      */
+
+  /* semantic aliases */
+  --bg:          var(--bone);
+  --bg-alt:      var(--bone-deep);
+  --fg:          var(--ink);
+  --accent:      var(--sage);
+
+  /* ---- Type -------------------------------------------------- */
+  --font-serif: "Playfair Display", "Iowan Old Style", "Palatino Linotype",
+                Palatino, Georgia, serif;
+
+  /* fluid type scale — everything is Playfair Display */
+  --fs-display: clamp(2.9rem, 1.6rem + 5.6vw, 6rem);
+  --fs-h1:      clamp(2.25rem, 1.5rem + 3.2vw, 3.85rem);
+  --fs-h2:      clamp(1.75rem, 1.3rem + 1.9vw, 2.6rem);
+  --fs-h3:      clamp(1.35rem, 1.15rem + 0.9vw, 1.7rem);
+  --fs-lead:    clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  --fs-body:    1.0625rem;   /* 17px */
+  --fs-small:   0.9375rem;   /* 15px */
+  --fs-label:   0.72rem;     /* uppercase tracking labels */
+
+  --lh-tight:   1.08;
+  --lh-snug:    1.25;
+  --lh-body:    1.7;
+
+  --tr-label:   0.2em;       /* letter-spacing for labels */
+  --tr-wide:    0.06em;
+
+  /* ---- Space ------------------------------------------------- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs:  0.75rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 6rem;
+  --section-y: clamp(4rem, 3rem + 6vw, 8.5rem);
+
+  /* ---- Layout ------------------------------------------------ */
+  --maxw:      1400px;   /* full site frame        */
+  --maxw-text: 62ch;     /* comfortable reading col */
+  --gutter:    clamp(1.25rem, 0.5rem + 3.5vw, 3.5rem);
+  --grid-gap:  clamp(1.25rem, 0.6rem + 2.4vw, 2.75rem);
+
+  /* ---- Motion (deliberately minimal) ------------------------- */
+  --ease:      cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast:  180ms;
+  --dur:       360ms;
+  --dur-slow:  1200ms;   /* hero crossfade only */
+
+  --nav-h: 76px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-h: 64px;
+  }
+}
