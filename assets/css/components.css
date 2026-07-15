@@ -103,11 +103,12 @@
 .lang__btn:hover { color: var(--sage-deep); }
 .lang__sep { color: var(--line); }
 
-/* Social icons */
+/* Social icons — sit at the far left of the nav, before the first link */
 .nav__social {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.55rem;
+  margin-right: 0.35rem; /* small breathing room before "About Studio" */
 }
 .nav__social-link {
   display: inline-flex;
@@ -115,7 +116,7 @@
   transition: color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
 .nav__social-link:hover { color: var(--sage-deep); transform: translateY(-1px); }
-.nav__social-link svg { width: 17px; height: 17px; display: block; }
+.nav__social-link svg { width: 14px; height: 14px; display: block; }
 
 /* Mobile toggle (hidden on desktop) */
 .nav__toggle {

@@ -99,13 +99,13 @@ FIORI.partials = (function () {
       '<header class="nav" id="site-nav">' +
         '<div class="wrap nav__inner">' +
           '<button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-drawer"><span></span></button>' +
-          '<nav class="nav__group nav__group--left" aria-label="Primary">' + leftLinks + "</nav>" +
+          '<nav class="nav__group nav__group--left" aria-label="Primary">' + socialHTML() + leftLinks + "</nav>" +
           '<a class="nav__logo" href="index.html" aria-label="' + cfg.brand.full + ' — home">' +
             '<span class="nav__logo-mark">' + cfg.brand.name + "</span>" +
             '<span class="nav__logo-sub">' + cfg.brand.sub + "</span>" +
           "</a>" +
           '<div class="nav__group nav__group--right">' +
-            rightLinks + socialHTML() + langHTML() + estimateBtn +
+            rightLinks + langHTML() + estimateBtn +
           "</div>" +
         "</div>" +
       "</header>" +

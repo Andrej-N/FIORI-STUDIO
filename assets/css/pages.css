@@ -151,6 +151,27 @@
   .split__aside { position: static; }
 }
 
+/* Home intro: placeholder image (left) + Our Story text (right) */
+.split--intro {
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: stretch;
+}
+.split--intro .split__story { max-width: 46ch; align-self: start; }
+.split--intro .split__media { display: flex; }
+/* Image fills the exact height of the story block (Our Story → Read our
+   story), so both sides align top and bottom as a single box. */
+.split--intro .split__media .media {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  min-height: 260px;
+}
+@media (max-width: 820px) {
+  .split--intro { grid-template-columns: 1fr; }
+  .split--intro .split__media .media { aspect-ratio: 4 / 5; height: auto; min-height: 0; }
+}
+
 /* value pillars used on About / Approach */
 .pillars {
   display: grid;
