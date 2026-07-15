@@ -318,6 +318,30 @@
   .grid--2,
   .grid--3,
   .grid--4 { grid-template-columns: 1fr; }
+
+  /* Home "Selected Work" scrolls sideways on phones instead of
+     stacking into a tall column. Scoped to the home grid only —
+     the full portfolio page keeps its vertical single column. */
+  [data-home-projects].grid--projects {
+    display: flex;
+    grid-template-columns: none;
+    gap: var(--space-md);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;              /* Firefox */
+    /* full-bleed to the screen edges so cards peek in and out */
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+  }
+  [data-home-projects].grid--projects::-webkit-scrollbar { display: none; }
+
+  [data-home-projects] > .project {
+    flex: 0 0 78%;
+    scroll-snap-align: start;
+  }
 }
 
 /* ------------------------------------------------------------ *
